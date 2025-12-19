@@ -1,2 +1,11 @@
 # Race-Day
-This repository is for creating a race day project which tells the consumer what their race number is and what time race they are partaking in.
+This is a beginner race day project completed as part of the Codecademy Backend course.
+
+## What it does
+- This will give a race number and race time depending on the runner's age and the time which they have registered.
+
+## Tech used
+- JavaScript.
+  
+## Notes
+This project is part of my learning journey and focuses on fundamentals.
